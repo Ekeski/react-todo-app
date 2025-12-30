@@ -30,3 +30,10 @@
 .inputContainer{
     display: flex;
 }
+
+@media (max-width: 480px) {
+    .todoform{
+        width: 90%;
+        padding: 15px;
+    }
+}

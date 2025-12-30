@@ -13,3 +13,14 @@
     margin: 50px;
     
 }
+
+@media (max-width:480px) {
+    .footer{
+        font-size: 1.2em;
+        padding: 8px;
+    }
+
+    .item{
+        margin: 20px;
+    }
+}

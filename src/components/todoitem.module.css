@@ -28,3 +28,10 @@
 .completed {
   text-decoration: line-through;
 }
+
+@media (max-width:480px) {
+  .item {
+    width: 90%;
+  }
+  
+}
